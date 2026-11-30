@@ -3,12 +3,9 @@
 </p>
 
 <p align="center">
-<img src="./c.jpeg" height="28" />
-<img src="./java.jpeg" height="28" />
-<img src="./python.jpeg" height="28" />
-<img src="./html.jpeg" height="28" />
-<img src="./php.jpeg" height="28" />
-</p>
-<p align="center">
-<img src="https://readme-time.vercel.app/api/clock" alt="clock">
+<img src="./c.jpeg" height="38" />
+<img src="./java.jpeg" height="38" />
+<img src="./python.jpeg" height="38" />
+<img src="./html.jpeg" height="38" />
+<img src="./php.jpeg" height="38" />
 </p>
